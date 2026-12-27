@@ -1,5 +1,6 @@
 # ShunyaVoice v1
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kshitij2703/Shunya-audio/blob/main/demo_colab.ipynb)
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-Kshitij271%2FShunyaVoice--v1-yellow)](https://huggingface.co/Kshitij271/ShunyaVoice-v1)
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 
